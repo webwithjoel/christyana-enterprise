@@ -1,0 +1,17 @@
+export const products = [
+  { id: 'gift-set', title: '4-Piece Perfume Gift Set (4 × 30ml)', category: 'perfumes', price: 15000, featured: true, image: '/images/gift-set.jpg', addOns: [{ id: 'gift-wrap', label: 'Gift wrap', price: 1000 }], sample: true },
+  { id: 'perfume-oils', title: 'Perfume Oil Roll-On 10ml', category: 'perfumes', price: 2500, featured: false, image: '/images/perfume-oils.jpg', noteLabel: 'Preferred scent', sample: true },
+  { id: 'body-mist', title: 'Vanilla Crush Body Mist 100ml', category: 'perfumes', price: 3000, featured: true, image: '/images/body-mist.jpg', sample: true },
+  { id: 'body-spray', title: "Men's Perfumed Body Spray 200ml", category: 'sprays', price: 3500, featured: true, image: '/images/body-spray.jpg', variants: [{ label: 'Fresh', price: 3500 }, { label: 'Orange', price: 4000 }, { label: 'Gold', price: 4500 }, { label: 'Black', price: 5000 }], sample: true },
+  { id: 'roll-on', title: 'Extra Protection Roll-On (48h)', category: 'sprays', price: 1500, featured: true, image: '/images/roll-on.jpg', variants: [{ label: 'Standard', price: 1500 }, { label: 'Premium', price: 2500 }], sample: true },
+  { id: 'reed-diffuser', title: 'Scented Reed Diffuser for Home and Office', category: 'home', price: 7000, featured: true, image: '/images/reed-diffuser.jpg', scents: ['Green Apple', 'Thai Dragon Fruit', 'Vanilla & Spice'] },
+  { id: 'net-pant', title: 'Lace Net Pant', category: 'lingerie', price: 1500, featured: true, image: '/images/net-pant.jpg', colours: ['Mint', 'Red', 'Blue'], sizes: ['S', 'M', 'L', 'XL'] },
+  { id: 'thong', title: 'Lace Thong / G-String', category: 'lingerie', price: 1500, featured: false, image: '/images/thong.jpg', colours: ['Red', 'Black'], sizes: ['S', 'M', 'L', 'XL'] },
+  { id: 'booty-short', title: 'Seamless Booty Short', category: 'lingerie', price: 1500, featured: false, image: '/images/booty-short.jpg', colours: ['Nude', 'Black'], sizes: ['S', 'M', 'L', 'XL'] },
+  { id: 'bralette', title: 'Seamless Bralette', category: 'lingerie', price: 2500, featured: true, image: '/images/bralette.jpg', colours: ['Nude', 'Black'], colourImages: { Black: '/images/bralette-black.jpg' }, sizes: ['S', 'M', 'L'] },
+  { id: 'boxers', title: "Men's 3-in-1 Big Band Cotton Boxers", category: 'lingerie', price: 5500, featured: false, image: '/images/boxers.jpg', sizes: ['M', 'L', 'XL', 'XXL'] },
+  { id: 'night-gown', title: 'Satin Night Gown', category: 'nightwear', price: 2500, featured: true, image: '/images/night-gown.jpg', sizes: ['S', 'M', 'L', 'XL'] },
+  { id: 'night-wear-set', title: '3-in-1 Night Wear Set', category: 'nightwear', price: 4000, featured: false, image: '/images/night-wear-set.jpg', sizes: ['S', 'M', 'L', 'XL'] },
+  { id: 'thrift-gown', title: 'Thrift Gown', category: 'thrift', price: 7000, featured: false, image: '/images/thrift-gown.jpg', sizes: ['S', 'M', 'L', 'XL'], noteLabel: 'Size or style note', sample: true },
+  { id: 'thrift-top', title: 'Thrift Top', category: 'thrift', price: 4500, featured: false, image: '/images/thrift-top.jpg', sizes: ['S', 'M', 'L', 'XL'], noteLabel: 'Size or style note', sample: true },
+]
